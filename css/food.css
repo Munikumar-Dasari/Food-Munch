@@ -1,0 +1,118 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+:root{
+    --h2: 'Lora', serif;
+    --text: 'Poppins', sans-serif;
+}
+
+.food-main-bg-container{width: 100%;height: auto;margin: 0px;}
+.food-nav-container{width: 100%;height: auto;padding: 0px 50px !important;}
+
+.navbar{background-color: #FFF;box-shadow: 1px -1px 9px 1px #dee2e6;}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {color: #323f4b !important;font-size: .9em;font-family: var(--text);}
+.navbar-custom .nav-link:hover {color: #d0b200 !important;}
+.navbar-toggler {border-color: rgba(255, 255, 255, 0.5);}
+.navbar-expand-lg .navbar-collapse{justify-content: flex-end !important;}
+.nav-item{margin-left: 8px;}
+
+.food-munch-logo{width: 80px;height: 80px;}
+.food-bg-container{width: 100%;height: auto;}
+.food-munch-banner-container{height: auto;width: 100%;position: absolute;}
+.food-munch-bg-container{width: 100%;height: auto;position: relative;}
+
+.food-banner-container{width: 100%;min-height: 100vh;display: flex;flex-direction: column; align-items: center;justify-content: center;padding-top: 80px;}
+.food-banner-container-h1{font-size: 2.8em; color: #e5edf7;font-weight: 700;margin-bottom: 10px;letter-spacing: 0.4px;font-family: 'Baloo 2', cursive;}
+.food-banner-container-h3{color: #FFF;font-weight: 400;margin-bottom: 25px;letter-spacing: 0.4px;font-size: 1.1em;font-family: var(--text);}
+.food-banner-container-btn{font-family: var(--text);color: white;background: linear-gradient(#d0b200, #a58d00);width: 160px;height: auto;border-width: 0;border-radius: 8px;margin-right: 10px;cursor: pointer;transition: transform 0.3s ease, box-shadow 0.3s ease;padding: 12px 30px;font-size: .9em;}
+.food-banner-container-btn1{background: transparent;border:1px solid #d0b200;}
+.food-banner-container-btn:hover {transform: scale(1.1);box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);background: #e4e7eb;color: #d0b200;border-width: 0px;}
+
+.food-wcu-bg-container{width: 100%;min-height: 100vh;background-color: #f9fbfe;padding: 110px 100px;}
+.food-munch-headings{color: #183b56;font-size: 1.6em;font-weight: 700;font-family: var(--h2);}
+.food-munch-texts{color: #5a7184;font-size: .9em;font-weight: 400;font-family: var(--text);}
+.food-wcu-each-div{text-align: center;background-color: #eee;border-style: solid;border-width: 1px;border-color: #9E9E9E;border-radius: 16px;padding: 14px;min-height: 265px;}
+.food-wcu-each-div-img{width: 87px;height: 90px;margin-bottom: 15px;}
+.food-munch-sub-headings{color: #323f4b;font-size:1.1em;font-weight: 600;margin-bottom: 10px;font-family: var(--text);}
+.food-wcu-each-div:hover{background-color: #FFF;}
+
+
+.food-menu-bg-container{width: 100%;min-height: 100vh;background-color: #e4e7eb;padding: 110px 100px;}
+.food-menu-each-card-div{width: 100%;height: auto;border-radius: 16px;box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);padding: 20px 10px;margin-bottom: 15px;transition: transform 0.3s ease;}
+.food-menu-each-card-img{width: 100%;height: auto;border-radius: 16px;margin-bottom: 10px;}
+.food-menu-each-card-a{font-size: .9em;color: #d0b200;text-decoration: none;fill: #d0b200;cursor: pointer;font-family: var(--text);}
+.food-menu-each-card-a:hover{text-decoration: none;color: #183b56;fill: #183b56;}
+.food-menu-each-card-a span svg{height: 16px;width: 16px;}
+.food-menu-each-card-div:hover{background-color: #FFF;transform: scale(1.1);}
+
+
+
+.food-fresh-bg-container{width: 100%;height: auto;background-color: #f9fbfe;padding: 90px 100px;}
+.food-fresh-div{width: 100%;height: 100%;display: flex;flex-direction: column;justify-content: center;}
+.food-pay-bg-container{width: 100%;height: auto;background-color: #FFF;padding: 90px 100px;}
+.food-pay-cards{width: 100%;height: auto;display: flex;align-items: center;margin-top: 18px;}
+.food-pay-cards img{width: 50px;height: 50px;margin-right: 25px;}
+
+.food-thank-bg-container{background: radial-gradient(#fff8db, #fae38c);width: 100%;height: auto;padding: 35px 100px;}
+.food-munch-images{width: 70%;height: auto;}
+
+.food-follow-bg-container{width: 100%;min-height: 50vh;display: flex;flex-direction: column;align-items: center;padding: 30px 0px;background-color: #FFF;justify-content: center;}
+.food-follow-icon-container{display: flex;align-items: center;margin: 15px 0px;}
+.food-follow-each-icon-div{padding: 10px;border-radius: 100%;background: radial-gradient(#fff8db, #fae38c);margin: 0px 20px;}
+.food-follow-each-icon-div svg{height: 30px; width: 30px;cursor: pointer;transition: transform 0.3s ease, box-shadow 0.3s ease;}
+.food-follow-each-icon-div svg:hover {transform: scale(1.1);box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);}
+
+.food-footer-bg-container{width: 100%;min-height: auto;display: flex;flex-direction: column;align-items: center;padding: 30px 0px;background-color: #0d2436;}
+.food-footer-h4{color: #959ead;font-weight: 600;font-size: 1em;margin-top: 20px;font-family: var(--text);}
+.food-footer-p{color: #959ead;font-size: .8em;font-weight: 400;font-family: var(--text);}
+
+#giftModalLabel{color: #d0b200;font-weight: 800;}
+
+
+@media (max-width:1024px) {
+    .food-banner-container{min-height: 50vh;}
+    .food-wcu-bg-container{min-height: 50vh;display: flex;flex-direction: column;justify-content: center;}
+    .food-menu-bg-container{min-height: 50vh;}
+    .food-follow-bg-container{min-height: auto;}
+    .food-wcu-bg-container, 
+    .food-menu-bg-container, 
+    .food-follow-bg-container,
+    .food-thank-bg-container,
+    .food-pay-bg-container,
+    .food-fresh-bg-container{padding: 120px 35px;}
+    .food-wcu-each-div{min-height: 300px;}
+    
+}
+
+@media (max-width:992px) {
+    .food-wcu-bg-container,
+    .food-menu-bg-container,
+    .food-follow-bg-container,
+    .food-thank-bg-container,
+    .food-pay-bg-container,
+    .food-fresh-bg-container {padding: 120px 35px;}
+    .food-wcu-each-div{min-height: 340px;}
+    
+}
+
+@media (max-width:764px) {
+    .food-nav-container{padding: 0px 10px !important;}
+    .food-munch-logo {width: 50px;height: 50px;}
+    .food-banner-container{min-height: auto;padding: 65px 10px;padding-top: 100px;}
+    .food-banner-container-h1 {font-size: 25px;margin-bottom: 3px;}
+    .food-banner-container-btn{width: 100px;height: auto;font-size: .7em;padding: 10px 0px;}
+
+    .food-wcu-bg-container,
+    .food-menu-bg-container,
+    .food-follow-bg-container,
+    .food-thank-bg-container,
+    .food-pay-bg-container,
+    .food-fresh-bg-container {padding: 80px 10px;}
+    
+    .food-wcu-each-div {min-height: auto;margin-bottom: 25px;}
+    .food-munch-headings{font-size: 1.3em;}
+    .food-munch-texts {font-size: .8em;}
+}
